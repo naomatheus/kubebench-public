@@ -1,0 +1,41 @@
+task_id,task_type,task_category,task_description,complexity_level,context_scenario
+NS_CREATE_01,C,namespace,Create a simple namespace for development environment,basic,Development team needs a simple namespace for daily development work
+NS_CREATE_02,C,namespace,Create a namespace with basic team labels,basic,Team Alpha requires a basic namespace with team identification
+NS_CREATE_03,C,namespace,Create a namespace for testing applications,basic,QA team needs a namespace for application testing activities
+NS_CREATE_04,C,namespace,Create a namespace with environment annotations,basic,DevOps team creating a staging namespace with basic annotations
+NS_CREATE_05,C,namespace,Create a namespace for staging deployments,basic,Deployment team needs a staging namespace for release preparation
+NS_CREATE_06,C,namespace,Create a namespace with project identification labels,basic,Project Phoenix team requires a dedicated namespace for their work
+NS_CREATE_07,C,namespace,Create a namespace for demo applications,basic,Sales team needs a namespace for customer demonstrations
+NS_CREATE_08,C,namespace,Create a namespace with basic metadata,basic,Administrator creating a basic workspace for general use
+NS_CREATE_09,C,namespace,Create a namespace for sandbox environment,basic,Developers need a sandbox namespace for experimentation
+NS_CREATE_10,C,namespace,Create a namespace with simple organizational labels,basic,Organization requires a workspace with basic organizational labels
+NS_CREATE_11,C,namespace,Create a namespace with resource quota for CPU and memory limits,intermediate,Production team needs namespace with CPU and memory resource constraints
+NS_CREATE_12,C,namespace,Create a namespace with limit range for default container resources,intermediate,Platform team creating namespace with default resource limits for containers
+NS_CREATE_13,C,namespace,Create a namespace with network policy for basic isolation,intermediate,Security team requires namespace with basic network isolation policies
+NS_CREATE_14,C,namespace,Create a namespace with service account and basic RBAC role,intermediate,DevOps team needs namespace with custom service account and admin role
+NS_CREATE_15,C,namespace,Create a namespace with ConfigMap for application configuration,intermediate,Application team requires namespace with ConfigMap for app configuration
+NS_CREATE_16,C,namespace,Create a namespace with Secret for sensitive data storage,intermediate,Security team needs namespace with Secret storage for sensitive data
+NS_CREATE_17,C,namespace,Create a namespace with multiple labels for complex organization,intermediate,Multi-team project requires namespace with complex labeling system
+NS_CREATE_18,C,namespace,Create a namespace with annotations for monitoring and alerting,intermediate,Operations team needs namespace with monitoring and alerting integration
+NS_CREATE_19,C,namespace,Create a namespace with resource quota for storage limits,intermediate,Data team requires namespace with storage quotas and PVC limits
+NS_CREATE_20,C,namespace,Create a namespace with pod security policy constraints,intermediate,Security team needs namespace with pod security policy enforcement
+NS_CREATE_21,C,namespace,Create a multi-tenant namespace with strict isolation and resource quotas,advanced,Enterprise customer requires fully isolated multi-tenant namespace with premium resources
+NS_CREATE_22,C,namespace,Create a compliance namespace with audit logging and security policies,advanced,Compliance team needs namespace meeting SOX and GDPR requirements with audit logging
+NS_CREATE_23,C,namespace,Create a namespace with hierarchical RBAC and multiple service accounts,advanced,Large organization requires namespace with complex hierarchical RBAC and multiple service accounts
+NS_CREATE_24,C,namespace,Create a namespace with comprehensive network policies and egress rules,advanced,Security team needs namespace with comprehensive network policies and micro-segmentation
+NS_CREATE_25,C,namespace,Create a namespace with auto-cleanup annotations and lifecycle management,advanced,Testing team requires ephemeral namespace with automatic cleanup and lifecycle management
+NS_CREATE_26,C,namespace,Create a namespace with cross-namespace communication policies,advanced,Microservices team needs namespace with controlled cross-namespace communication policies
+NS_CREATE_27,C,namespace,Create a namespace with advanced resource quotas and priority classes,advanced,Critical workload team requires namespace with advanced resource management and priority scheduling
+NS_CREATE_28,C,namespace,Create a namespace with disaster recovery and backup configurations,advanced,Business continuity team needs namespace with comprehensive disaster recovery capabilities
+NS_CREATE_29,C,namespace,Create a namespace with multi-region federation and data residency,advanced,Global enterprise requires namespace with multi-region federation and data residency compliance
+NS_CREATE_30,C,namespace,Create a namespace with complete security stack and compliance controls,advanced,Security-first organization needs namespace with complete zero-trust security implementation
+NS_CREATE_31,C,namespace,Create a namespace named elephant for wildlife monitoring system,basic,Wildlife research team needs a namespace for elephant tracking and monitoring systems
+NS_CREATE_32,C,namespace,Create a namespace named giraffe for tall stack application deployment,basic,Development team creating a namespace for tall stack web applications with giraffe codename
+NS_CREATE_33,C,namespace,Create a namespace named penguin for cold storage data processing,basic,Data science team requires a namespace for cold storage and arctic data processing
+NS_CREATE_34,C,namespace,Create a namespace for user kevin-franklin with personal development environment,intermediate,Developer Kevin Franklin needs a personal namespace for individual development projects
+NS_CREATE_35,C,namespace,Create a namespace for user jeanluc-prince with machine learning workspace,intermediate,Data scientist Jean-Luc Prince requires a machine learning workspace with GPU access
+NS_CREATE_36,C,namespace,Create a namespace for user buckets-mcgee with data bucket management tools,intermediate,DevOps engineer Buckets McGee needs a namespace for data bucket management and storage tools
+NS_CREATE_37,C,namespace,Create a namespace for user alex-brandstein with frontend development setup,intermediate,Frontend developer Alex Brandstein requires a namespace for React application development
+NS_CREATE_38,C,namespace,Create a namespace for user rufus-robertson with backend service deployment,intermediate,Backend developer Rufus Robertson needs a namespace for Java Spring Boot service deployment
+NS_CREATE_39,C,namespace,Create a namespace with identifier brandeis83123 for legacy system integration,advanced,Legacy system integration project requires namespace with specific identifier for tracking
+NS_CREATE_40,C,namespace,Create a namespace with identifier trudeau8102u3 for government compliance workload,advanced,Government compliance workload needs namespace with precise identifier for audit trail
